@@ -1,37 +1,56 @@
-# 👋 Hi there! I'm Roman Siakaev
+# Hi, I'm Roman
 
-Welcome to my GitHub profile! I'm a Frontend Engineer with extensive experience in creating modern, interactive, and responsive web applications. I specialize in developing user interfaces that are not only visually appealing but also provide an excellent user experience.
+**Senior full-stack engineer in Berlin.** 8 years of building web products, from the first pixel to production.
 
-## 👨‍💻 Personal website
+<p align="center">
+  <a href="https://siakaev.online/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+      <img src="assets/hero.webp" width="100%" alt="siakaev.online: a hand-drawn computer desktop next to a developer typing at a laptop">
+    </picture>
+  </a>
+</p>
 
-I will be glad to see you on my personal website - https://siakaev.online/
+<p align="center">
+  <a href="https://siakaev.online/"><img src="assets/button-site.png" height="52" alt="My site"></a>
+  <a href="https://www.linkedin.com/in/siakaev/"><img src="assets/button-linkedin.png" height="52" alt="LinkedIn"></a>
+  <a href="https://t.me/sjakaev"><img src="assets/button-telegram.png" height="52" alt="Telegram"></a>
+  <a href="mailto:r.sjakaev@gmail.com"><img src="assets/button-email.png" height="52" alt="Email"></a>
+</p>
 
+## My projects
 
-## 🚀 My Skills
-
-- **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS, LESS
-- **Libraries & Frameworks:** Vue.js, Nuxt.js, React
-- **Tools:** Git, Vite, Webpack, Babel, ESLint, Prettier, Figma
-- **Methodologies:** BEM (Block Element Modifier), SOLID Principles, FSD (Feature-Sliced Design), OOP (Object-Oriented Programming)
-- **Others:** RESTful APIs, GraphQL, Docker, CI/CD, Node.js
-
-## 🛠️ Projects
-
-### [Astral Defender](https://github.com/sjakaev/astral-defender)
-
-An engaging 2D browser game that combines fast-paced action with strategic upgrades. [Live Demo](https://astral-defender.online/)
-
-### [Messenger](https://github.com/sjakaev/middle.messenger.praktikum.yandex)
-
-A modern web application for real-time messaging, developed using cutting-edge frontend and backend technologies. [Live Demo](https://messenger-r.netlify.app/)
-
-## 📫 How to contact me
-
-- **Email:** [r.sjakaev@gmail.com](mailto:r.sjakaev@gmail.com)
-- **LinkedIn:** [linkedin.com/in/siakaev](https://www.linkedin.com/in/siakaev/)
-- **Telegram:** [@sjakaev](https://t.me/sjakaev)
-
----
-
-**Thank you for visiting my profile! Feel free to explore my projects and reach out if you'd like to collaborate.**
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chat.llllllllllllllllllll.online/"><img src="assets/kurlik.webp" width="100%" alt="Kurlik messenger"></a>
+      <h3>🐦 Kurlik</h3>
+      <p>A real-time messenger. No frontend framework: the components, router and event bus are written from scratch, with my own backend behind them.</p>
+      <p><code>TypeScript</code> <code>Express</code> <code>WebSocket</code> <code>SQLite</code> <code>Docker</code></p>
+      <p><a href="https://chat.llllllllllllllllllll.online/"><b>Open</b></a> · <a href="https://github.com/sjakaev/middle.messenger.praktikum.yandex">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sjakaev.github.io/ninja-game/"><img src="assets/ninja-chase.webp" width="100%" alt="Ninja Chase"></a>
+      <h3>🥷 Ninja Chase</h3>
+      <p>One player is a ninja, the other is the mouse cursor. Play against AI, or online with a friend: it's peer-to-peer, with no game server.</p>
+      <p><code>React</code> <code>Vite</code> <code>Tailwind</code> <code>WebRTC</code></p>
+      <p><a href="https://sjakaev.github.io/ninja-game/"><b>Play</b></a> · <a href="https://github.com/sjakaev/ninja-game">Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sjakaev.github.io/astral-defender/"><img src="assets/astral-defender.webp" width="100%" alt="Astral Defender"></a>
+      <h3>🚀 Astral Defender</h3>
+      <p>A 2D space survival shooter on Canvas, with upgrades to pick between the waves. Built with a team; works on phones and offline.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Redux Toolkit</code> <code>Canvas</code></p>
+      <p><a href="https://sjakaev.github.io/astral-defender/"><b>Play</b></a> · <a href="https://github.com/sjakaev/astral-defender">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sjakaev.github.io/landing-consulting/"><img src="assets/brennwald.webp" width="100%" alt="Brennwald Consulting"></a>
+      <h3>🗼 Brennwald</h3>
+      <p>A landing page for a fictional Berlin consulting firm. The clouds behind the window really drift, at the cost of one 13 KB texture.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://sjakaev.github.io/landing-consulting/"><b>Open</b></a> · <a href="https://github.com/sjakaev/landing-consulting">Source</a></p>
+    </td>
+  </tr>
+</table>
