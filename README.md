@@ -61,12 +61,17 @@
           <img src="assets/cv-creator-light.webp" width="100%" alt="CV Creator">
         </picture>
       </a>
-    </td>
-    <td width="50%" valign="top">
       <h3>CV Creator</h3>
       <p>A resume and cover letter builder with a live PDF preview and ATS-friendly templates. Runs entirely in the browser: no sign-up, your data stays with you.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Zustand</code></p>
       <p><a href="https://cv-creator-eu.netlify.app/"><b>Open</b></a> · <a href="https://github.com/sjakaev/cv-creator">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://siakaev.online/"><img src="assets/portfolio.webp" width="100%" alt="Portfolio"></a>
+      <h3>Portfolio</h3>
+      <p>My site is a hand-drawn computer: windows, folders, a music player, Snake and Paint. Every outline is redrawn a few times a second.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>SVG filters</code></p>
+      <p><a href="https://siakaev.online/"><b>Open</b></a></p>
     </td>
   </tr>
 </table>
